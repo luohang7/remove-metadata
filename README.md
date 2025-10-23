@@ -49,3 +49,8 @@ python remove_png_metadata.py "C:\\path\\to\\dir" --fast --workers 4
 - 不会改变像素与画质，只删除元数据；会原地覆盖源文件。
 - 若遇到“文件被占用/权限不足”，请关闭相关程序后重试。
 
+### 许可
+
+本项目采用 MIT 许可协议，详见 `LICENSE` 文件。
+
+
